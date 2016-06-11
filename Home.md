@@ -68,7 +68,7 @@ filemenu.add_separator()
 filemenu.add_command(label="Exit",command=exit)
 helpmenu.add_command(label="About...",command=hello)
 
-#Estrutura Displey
+#Estrutura Display
 D = Entry(win, bd= 5, width = 30)
 D.pack(side=TOP)
 
